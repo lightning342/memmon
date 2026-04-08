@@ -1,0 +1,14 @@
+# User config — contains personal threshold/interval settings
+memmon_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments (if one is ever added)
+venv/
+.venv/
+
+# OS
+Thumbs.db
+desktop.ini
